@@ -1,0 +1,21 @@
+Q2 INGRESSOS — PAINEL ADMINISTRATIVO
+
+Site público: /
+Painel: /admin
+Edite nome e e-mail do perfil, evento, data, local, nome e setor do ingresso, foto do perfil, capa e imagem de QR ilustrativa. Salvar publica as alterações para todos os visitantes.
+
+TESTE LOCAL
+1. Instale Node.js 20+.
+2. Extraia o ZIP e copie .env.example para .env.
+3. No .env, defina ADMIN_PASSWORD com uma senha forte e SESSION_SECRET com uma chave aleatória longa.
+4. No terminal, nesta pasta, execute npm install e depois npm start.
+5. Abra http://localhost:3000 e para editar abra http://localhost:3000/admin.
+
+PUBLICAR NA INTERNET
+Hospede como aplicação Node.js com HTTPS. Configure NODE_ENV=production, ADMIN_PASSWORD e SESSION_SECRET nas variáveis privadas da hospedagem. Configure armazenamento persistente para as pastas data e uploads; sem disco persistente, alterações e imagens podem se perder após reiniciar ou novo deploy. Depois acesse https://SEU-DOMINIO/admin.
+
+SEGURANÇA
+Não compartilhe sua senha administrativa e não publique o arquivo .env.
+
+AVISO
+Este projeto é uma demonstração. Os ingressos e QR Codes não são válidos para entrada em eventos. Alterar a imagem do QR Code não cria um ingresso real nem valida acesso.
